@@ -21,7 +21,7 @@ const Dashboard = () => {
          Authorization: `Bearer ${await getToken()}`
        }
      });
-     if(data.success) {
+     if(data.success) { 
        setCreations(data.creations);
      }
      else {
