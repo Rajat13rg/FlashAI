@@ -19,6 +19,7 @@ const App = () => {
 
   return (
     <div>
+      
     <Toaster />
       <Routes>
         <Route path='/' element={<Home />} />
